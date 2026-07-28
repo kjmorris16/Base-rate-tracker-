@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mortgage &amp; Base Rate Tracker</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="dashboard">
+
+  <header class="page-header">
+    <h1>Mortgage Tracker</h1>
+    <p class="subtitle">Base rate, LTV and mortgage rate comparison — all data stays in this browser</p>
+  </header>
+
+  <section class="rate-card" id="rateCard">
+    <div class="rate-card-top">
+      <div class="rate-card-main">
+        <span class="rate-label">Bank of England Base Rate</span>
+        <span class="rate-value" id="rateValue">—</span>
+        <span class="rate-status" id="rateStatus">Loading…</span>
+      </div>
+      <div class="rate-card-actions">
+        <button type="button" class="btn btn-invert" id="refreshRateBtn">Refresh</button>
+        <button type="button" class="btn btn-invert" id="editRateBtn">Edit manually</button>
+      </div>
+    </div>
+
+    <form id="rateEditForm" class="rate-edit-form hidden">
+      <label>Rate (%)
+        <input type="number" step="0.01" min="0" max="20" id="manualRateInput" required>
+      </label>
+      <label>As-of date
+        <input type="date" id="manualDateInput" required>
+      </label>
+      <div class="rate-edit-actions">
+        <button type="submit" class="btn btn-invert">Save</button>
+        <button type="button" class="btn btn-ghost-invert" id="cancelManualRate">Cancel</button>
+      </div>
+    </form>
+
+    <div class="rate-history">
+      <h3>Recent changes</h3>
+      <table id="rateHistoryTable">
+        <thead><tr><th>Effective date</th><th>Rate</th></tr></thead>
+        <tbody></tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="grid-two">
+    <div class="card" id="profileCard">
+      <h2>My mortgage profile</h2>
+      <form id="profileForm">
+        <label>Current lender
+          <input type="text" id="lender" placeholder="e.g. Barclays">
+        </label>
+
+        <label>Region
+          <select id="region">
+            <option value="England">England</option>
+            <option value="Scotland">Scotland</option>
+            <option value="Wales">Wales</option>
+            <option value="Northern Ireland">Northern Ireland</option>
+          </select>
+        </label>
+
+        <label>Property value (£)
+          <input type="number" id="propertyValue" min="0" step="1000">
+        </label>
+
+        <label>Mortgage left to pay (£)
+          <input type="number" id="mortgageLeft" min="0" step="1000">
+        </label>
+
+        <label>Mortgage term
+          <span class="range-row">
+            <input type="range" id="term" min="1" max="40" step="1">
+            <span class="range-value"><span id="termValue">36</span> years</span>
+          </span>
+        </label>
+      </form>
+    </div>
+
+    <div class="card" id="ltvCard">
+      <h2>Loan-to-value</h2>
+      <div class="ltv-display">
+        <span class="ltv-percent" id="ltvPercent">—</span>
+        <div class="ltv-bar"><div class="ltv-fill" id="ltvFill"></div></div>
+        <p class="ltv-detail" id="ltvDetail"></p>
+      </div>
+    </div>
+  </section>
+
+  <section class="card">
+    <h2>Rate comparison <span class="card-subtitle">(manual entry — paste in the latest from comparison sites)</span></h2>
+    <table class="comparison-table" id="comparisonTable">
+      <thead>
+        <tr><th>Mortgage type</th><th>Interest rate (%)</th><th>Notes</th></tr>
+      </thead>
+      <tbody>
+        <tr data-type="Two year fixed">
+          <td>Two year fixed</td>
+          <td><input type="number" step="0.01" min="0" max="20" class="rate-input"></td>
+          <td><input type="text" class="notes-input" placeholder="e.g. lender / product"></td>
+        </tr>
+        <tr data-type="Three year fixed">
+          <td>Three year fixed</td>
+          <td><input type="number" step="0.01" min="0" max="20" class="rate-input"></td>
+          <td><input type="text" class="notes-input" placeholder="e.g. lender / product"></td>
+        </tr>
+        <tr data-type="Five year fixed">
+          <td>Five year fixed</td>
+          <td><input type="number" step="0.01" min="0" max="20" class="rate-input"></td>
+          <td><input type="text" class="notes-input" placeholder="e.g. lender / product"></td>
+        </tr>
+        <tr data-type="Variable">
+          <td>Variable</td>
+          <td><input type="number" step="0.01" min="0" max="20" class="rate-input"></td>
+          <td><input type="text" class="notes-input" placeholder="e.g. lender / product"></td>
+        </tr>
+      </tbody>
+    </table>
+  </section>
+
+  <footer class="page-footer">
+    <p>Everything on this page is stored only in this browser's local storage. The base rate card attempts a live fetch from the Bank of England statistical database; if your browser blocks the cross-origin request, use "Refresh" to retry or "Edit manually" to enter the rate yourself.</p>
+  </footer>
+
+</div>
+<script src="app.js"></script>
+</body>
+</html>
