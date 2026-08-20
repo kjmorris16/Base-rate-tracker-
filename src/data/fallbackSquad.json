@@ -1,0 +1,34 @@
+{
+  "team": {
+    "id": "fallback-cafc",
+    "name": "Charlton Athletic",
+    "badge": null
+  },
+  "players": [
+    { "id": "fb-1",  "name": "Ashley Maynard-Brewer", "position": "Goalkeeper", "number": 1,  "nationality": "England", "photo": null },
+    { "id": "fb-2",  "name": "Harvey Isted",           "position": "Goalkeeper", "number": 13, "nationality": "England", "photo": null },
+    { "id": "fb-3",  "name": "Loucas Ross",            "position": "Goalkeeper", "number": 40, "nationality": "England", "photo": null },
+
+    { "id": "fb-4",  "name": "Josh Edwards",           "position": "Defender", "number": 2,  "nationality": "England", "photo": null },
+    { "id": "fb-5",  "name": "Terell Thomas",          "position": "Defender", "number": 5,  "nationality": "England", "photo": null },
+    { "id": "fb-6",  "name": "Lloyd Jones",            "position": "Defender", "number": 6,  "nationality": "Wales", "photo": null },
+    { "id": "fb-7",  "name": "Tayo Edun",               "position": "Defender", "number": 3,  "nationality": "England", "photo": null },
+    { "id": "fb-8",  "name": "Karoy Anderson",         "position": "Defender", "number": 23, "nationality": "England", "photo": null },
+    { "id": "fb-9",  "name": "Alex Mitchell",          "position": "Defender", "number": 12, "nationality": "England", "photo": null },
+    { "id": "fb-10", "name": "Fraser Horsfall",        "position": "Defender", "number": 26, "nationality": "England", "photo": null },
+
+    { "id": "fb-11", "name": "George Dobson",          "position": "Midfielder", "number": 4,  "nationality": "England", "photo": null },
+    { "id": "fb-12", "name": "Alex Gilbey",            "position": "Midfielder", "number": 10, "nationality": "England", "photo": null },
+    { "id": "fb-13", "name": "Greg Docherty",          "position": "Midfielder", "number": 8,  "nationality": "Scotland", "photo": null },
+    { "id": "fb-14", "name": "Conor Coventry",         "position": "Midfielder", "number": 17, "nationality": "England", "photo": null },
+    { "id": "fb-15", "name": "Aaron Henry",            "position": "Midfielder", "number": 22, "nationality": "England", "photo": null },
+    { "id": "fb-16", "name": "Tyler Cordner",          "position": "Midfielder", "number": 16, "nationality": "England", "photo": null },
+    { "id": "fb-17", "name": "Ryan Sondes",            "position": "Midfielder", "number": 21, "nationality": "England", "photo": null },
+
+    { "id": "fb-18", "name": "Miles Leaburn",          "position": "Forward", "number": 9,  "nationality": "England", "photo": null },
+    { "id": "fb-19", "name": "Charlie Kelman",         "position": "Forward", "number": 19, "nationality": "England", "photo": null },
+    { "id": "fb-20", "name": "Alfie May",              "position": "Forward", "number": 14, "nationality": "England", "photo": null },
+    { "id": "fb-21", "name": "Corey Blackett-Taylor",  "position": "Forward", "number": 11, "nationality": "England", "photo": null },
+    { "id": "fb-22", "name": "Tyreece Campbell",       "position": "Forward", "number": 29, "nationality": "England", "photo": null }
+  ]
+}

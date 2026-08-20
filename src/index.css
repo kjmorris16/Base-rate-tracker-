@@ -1,0 +1,14 @@
+@import "tailwindcss";
+
+@theme {
+  --color-charlton-red: #d2122e;
+  --color-charlton-red-dark: #a30e24;
+  --color-charlton-maroon: #6b0f1a;
+  --color-charlton-navy: #10182b;
+  --color-pitch-a: #3e8e3e;
+  --color-pitch-b: #347c34;
+}
+
+body {
+  background-color: var(--color-charlton-navy);
+}
